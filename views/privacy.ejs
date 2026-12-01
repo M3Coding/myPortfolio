@@ -1,142 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Privacy Policy</title>
-        <!-- Favicon-->
-        <link rel="icon" type="image/x-icon" href="/public/images/favicon.ico" />
-        <!-- Bootstrap Icons-->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Merriweather+Sans:400,700" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic" rel="stylesheet" type="text/css" />
-        <!-- SimpleLightbox plugin CSS-->
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.css" rel="stylesheet" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="/styles/home.css" rel="stylesheet" />
-    </head>
-<body>
-    <div>
-        <div><a href="/home"><img src="/images/CodingLifeCorp_Logo.png" alt="" width="300" height="300"></a></div>
+  <head>
+    <%- include('partials/head', { title: 'Privacy Policy | Coding Life Corp.' }) %>
+  </head>
+  <body>
+    <%- include('partials/nav', { navBase: '/home', navSolid: true }) %>
+
+    <header class="legal-hero">
+      <div class="container reveal">
+        <a href="/home"><img class="legal-logo" src="/images/CodingLifeCorp_Logo.png" alt="Coding Life Corp. logo" width="112" height="112" /></a>
         <h1>Coding Life Corp. Privacy Policy</h1>
-        <div>
-            <p>Last Updated: October 29, 2025</p>
+        <span class="date-pill"><i class="bi bi-clock-history" aria-hidden="true"></i>Last Updated: October 29, 2025</span>
+      </div>
+    </header>
+
+    <main class="container pb-5">
+      <ol class="legal-content">
+        <li class="reveal">
+          <h2>Introduction</h2>
+          <p>Coding Life Corp (“we,” “our,” or “us”) respects your privacy and is committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, and safeguard your information when you use our website, products, and IT services.</p>
+        </li>
+        <li class="reveal">
+          <h2>Information We Collect</h2>
+          <p>We may collect personal information that you voluntarily provide when you:</p>
+          <ul>
+            <li>Request website development or IT services</li>
+            <li>Subscribe to our communications or SMS updates</li>
+            <li>Contact us for support or consultation</li>
+          </ul>
+          <p class="mt-3 mb-0">The information collected may include your name, email address, phone number, and any details you provide related to your project or service needs.</p>
+        </li>
+        <li class="reveal">
+          <h2>How We Use Your Information</h2>
+          <p>We use your information to:</p>
+          <ul>
+            <li>Provide and improve our web development and IT services</li>
+            <li>Communicate with you about your projects, updates, or inquiries</li>
+            <li>Send important notifications, including service alerts or appointment reminders</li>
+            <li>Comply with legal and contractual obligations</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <h2>SMS Messaging Policy</h2>
+          <p>By opting into our SMS communications, you consent to receive text messages related to Coding Life Corp services, updates, or support.</p>
+          <p>No mobile information will be shared with third parties/affiliates for marketing/promotional purposes. All other categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.</p>
+          <p class="mb-0">Message frequency may vary. Message and data rates may apply. You can opt out at any time by replying STOP or request assistance by replying HELP.</p>
+        </li>
+        <li class="reveal">
+          <h2>Data Protection and Security</h2>
+          <p class="mb-0">We implement appropriate administrative, technical, and physical safeguards to protect your information from unauthorized access, alteration, disclosure, or destruction.</p>
+        </li>
+        <li class="reveal">
+          <h2>Sharing of Information</h2>
+          <p>We do not sell, rent, or trade your personal information. We may share limited data only when necessary to:</p>
+          <ul>
+            <li>Fulfill a service request or contract (e.g., website hosting providers)</li>
+            <li>Comply with legal requirements or court orders</li>
+            <li>Protect our rights and ensure service integrity</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <h2>Your Privacy Rights</h2>
+          <p>You have the right to request access, correction, or deletion of your personal information. To make such a request, please contact us at:</p>
+          <p class="mb-0">
+            <i class="bi bi-envelope text-accent" aria-hidden="true"></i> <a href="mailto:codinglifecorp@gmail.com">codinglifecorp@gmail.com</a><br />
+            <i class="bi bi-telephone text-accent" aria-hidden="true"></i> <a href="tel:+19125893385">912-589-3385</a>
+          </p>
+        </li>
+        <li class="reveal">
+          <h2>Updates to This Policy</h2>
+          <p class="mb-0">We may update this Privacy Policy periodically. The revised policy will be posted on our website with the “Last Updated” date.</p>
+        </li>
+        <li class="reveal">
+          <h2>Contact Information</h2>
+          <p>For any questions or concerns about this Privacy Policy, please contact:</p>
+          <p class="mb-0">
+            <strong class="text-body">Matthew Eady</strong><br />
+            Software Developer and IT Services<br />
+            Coding Life Corp<br />
+            <i class="bi bi-envelope text-accent" aria-hidden="true"></i> <a href="mailto:codinglifecorp@gmail.com">codinglifecorp@gmail.com</a><br />
+            <i class="bi bi-telephone text-accent" aria-hidden="true"></i> <a href="tel:+19125893385">912-589-3385</a>
+          </p>
+        </li>
+      </ol>
+
+      <section class="row justify-content-center mt-5" id="subscribe">
+        <div class="col-lg-7 col-xl-6 reveal">
+          <form class="form-card" action="/api/send-email" method="POST" data-ajax-form>
+            <div class="text-center mb-4">
+              <span class="eyebrow centered">Stay in the loop</span>
+              <h2 class="h3 mb-0">Subscribe to Coding 4 Life Corp.</h2>
+            </div>
+            <input type="hidden" name="message" value="Subscription request from the Privacy Policy page." />
+            <div class="row g-3">
+              <div class="col-12">
+                <div class="form-floating">
+                  <input class="form-control" id="sub-name" type="text" name="name" placeholder="Enter name..." autocomplete="name" required />
+                  <label for="sub-name">Name</label>
+                  <div class="invalid-feedback">A name is required.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-floating">
+                  <input class="form-control" id="sub-email" type="email" name="email" placeholder="example@example.com" autocomplete="email" required />
+                  <label for="sub-email">Email</label>
+                  <div class="invalid-feedback">A valid email is required.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-floating">
+                  <input class="form-control" id="sub-phone" type="tel" name="phone" placeholder="123456789" autocomplete="tel" required />
+                  <label for="sub-phone">Phone Number</label>
+                  <div class="invalid-feedback">A phone number is required.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="sms-opt-in" name="sms_opt_in" value="yes" />
+                  <label class="form-check-label text-muted small" for="sms-opt-in">Click to opt in to receiving SMS updates from Coding 4 Life Corp. Message frequency may vary. Message and data rates may apply. Reply STOP to opt out or HELP for help.</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-status success d-none" data-form-success role="status">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i> Thanks for subscribing!
+                </div>
+                <div class="form-status error d-none" data-form-error role="alert">
+                  <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i> Something went wrong. Please try again.
+                </div>
+                <button class="btn-pill btn-brand w-100" type="submit">Subscribe <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+              </div>
+            </div>
+          </form>
         </div>
-        <div>
-            <ol>
-                <li>
-                    <p>Introduction</p>
-                    <p>Coding Life Corp (“we,” “our,” or “us”) respects your privacy and is committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, and safeguard your information when you use our website, products, and IT services.</p>
-                </li>
-                <li>
-                    <p>Information We Collect</p>
-                    <p>We may collect personal information that you voluntarily provide when you: <br>
+      </section>
+    </main>
 
-- Request website development or IT services <br>
-
-- Subscribe to our communications or SMS updates <br>
-
-- Contact us for support or consultation <br>
-
-- The information collected may include your name, email address, phone number, and any details you provide related to your project or service needs.</p>
-                </li>
-                <li>
-                    <p>How We Use Your Information</p>
-                    <p>We use your information to: <br>
-
--Provide and improve our web development and IT services <br>
-
--Communicate with you about your projects, updates, or inquiries<br>
-
--Send important notifications, including service alerts or appointment reminders<br>
-
--Comply with legal and contractual obligations</p>
-                </li>
-                <li>
-                    <p>SMS Messaging Policy</p>
-                    <p>By opting into our SMS communications, you consent to receive text messages related to Coding Life Corp services, updates, or support.</p>
-
-<p>No mobile information will be shared with third parties/affiliates for marketing/promotional purposes. All other categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.</p>
-
-<p>Message frequency may vary. Message and data rates may apply. You can opt out at any time by replying STOP or request assistance by replying HELP.</p>
-                </li>
-                <li>
-                    <p>Data Protection and Security</p>
-                    <p>We implement appropriate administrative, technical, and physical safeguards to protect your information from unauthorized access, alteration, disclosure, or destruction.</p>
-                </li>
-                <li>
-                    <p>Sharing of Information</p>
-                    <p>We do not sell, rent, or trade your personal information. We may share limited data only when necessary to: <br>
-
-Fulfill a service request or contract (e.g., website hosting providers)<br>
-
-Comply with legal requirements or court orders<br>
-
-Protect our rights and ensure service integrity</p>
-                </li>
-                <li>
-                    <p>Your Privacy Rights</p>
-                    <p>You have the right to request access, correction, or deletion of your personal information. To make such a request, please contact us at:<br>
-📧 codinglifecorp@gmail.com<br>
-
-📞 912-589-3385</p>
-                </li>
-                <li>
-                    <p>Updates to This Policy</p>
-                    <p>We may update this Privacy Policy periodically. The revised policy will be posted on our website with the “Last Updated” date.</p>
-                </li>
-                <li>
-                    <p>Contact Information</p>
-                    <p>For any questions or concerns about this Privacy Policy, please contact: <br>
-Matthew Eady<br>
-Software Developer and IT Services<br>
-Coding Life Corp<br>
-📧 codinglifecorp@gmail.com<br>
-📞 912-589-3385</p>
-                </li>
-            </ol>
-        </div>
-
-        <h4 style="display:flex; align-items: center; justify-content: center;">Subscribe to Coding 4 Life Corp.</h4>
-
-        <div class="form" style="display:flex; align-items: center; justify-content: center;">
-        <form action="/sms_policy" style="margin: 5px;">
-            <label for="name">Name:</label>
-            <input type="text" id="name" placeholder="Enter name..." style="margin: 5px;"><br>
-            <label for="email">Email: </label>
-            <input type="email" placeholder="example@example.com" style="margin: 5px;"><br>
-            <label>Phone Number:</label>
-            <input type="tel" placeholder="123456789" style="margin: 5px;"><br>
-            <input type="radio">
-            <i style="margin: 10px;">Click to Opt-in receiving SMS updates from Coding 4 Life Corp.</i>
-            <br>
-            <input type="submit">
-            
-        </form>
-    </div>
-
-        
-    </div>
-
-    
-</body>
-<footer class="bg-light py-5">
-            <div class="container px-4 px-lg-5"><div class="small text-center text-muted">© <%= new Date().getFullYear();%> Coding4Life Corp.</div></div>
-            <div class="container px-4 px-lg-5"><div class="small text-center text-muted"><a href="/privacy"><i>Privacy Policy</i></a></div></div>
-        </footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- SimpleLightbox plugin JS-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="/public/scripts.js"></script>
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <!-- * *                               SB Forms JS                               * *-->
-        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+    <%- include('partials/footer') %>
+    <%- include('partials/scripts') %>
+  </body>
 </html>
-
-

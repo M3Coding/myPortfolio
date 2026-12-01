@@ -1,266 +1,171 @@
+<%
+  const skills = [
+    { icon: 'fab fa-html5', label: 'HTML5' },
+    { icon: 'fab fa-css3-alt', label: 'CSS3' },
+    { icon: 'fab fa-js-square', label: 'JavaScript' },
+    { icon: 'fab fa-node', label: 'Node' },
+    { icon: 'fab fa-bootstrap', label: 'Bootstrap' },
+    { icon: 'fab fa-node-js', label: 'Node.js' },
+    { icon: 'fab fa-aws', label: 'AWS' },
+    { icon: 'fab fa-git', label: 'Git' },
+    { icon: 'fab fa-github', label: 'GitHub' },
+    { icon: 'fab fa-npm', label: 'npm' },
+    { icon: 'fab fa-react', label: 'React' },
+    { icon: 'fa fa-database', label: 'Databases' },
+    { icon: 'fab fa-python', label: 'Python' },
+    { icon: 'fa fa-passport', label: 'Passport.js' },
+    { icon: 'fab fa-linux', label: 'Linux' },
+    { icon: 'fa fa-cloud', label: 'Cloud' },
+    { icon: 'fab fa-docker', label: 'Docker' }
+  ];
+  const workflow = ['Responsive Web Design', 'Cross Browser Testing & Debugging', 'End-to-End Development', 'Agile & Client-Centered Approach'];
+%>
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Matthew Eady Resume</title>
-        <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="/styles/resume.css" rel="stylesheet" />
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-            <a class="navbar-brand js-scroll-trigger" href="#page-top">
-                <span class="d-block d-lg-none">Matthew Eady</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="/images/portfolio/fullsize/profile.jpg" alt="..." /></span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="/home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
-                    <!-- <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Awards</a></li> -->
-                </ul>
-            </div>
-        </nav>
-        <!-- Page Content-->
-        <div class="container-fluid p-0">
-            <!-- About-->
-            <section class="resume-section" id="about">
-                <div class="resume-section-content">
-                    <h1 class="mb-0">
-                        Matthew
-                        <span class="text-primary">Eady</span>
-                    </h1>
-                    <div class="subheading mb-5">
-                        1809 Byrd Street S · (912) 589-3385 ·
-                        <a href="mailto:codinglifecorp@gmail.com">codinglifecorp@gmail.com</a>
-                    </div>
-                    <p class="lead mb-5">I have experience applying agile methodologies to develop and deploy secure, scalable systems and web solutions. My collaborative, hands-on approach allows me to translate business needs into practical, technical outcomes—whether through cloud-based infrastructure, CMS automation, or full-stack development—delivering real value to users and organizations.</p>
-                    <div class="social-icons">
-                        <a class="social-icon" href="https://www.linkedin.com/in/matthew-eady-577107282/"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="social-icon" href="https://github.com/M3Coding"><i class="fab fa-github"></i></a>
-                        
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Experience-->
-            <section class="resume-section" id="experience">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Experience</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Techincal Success Manager</h3>
-                            <div class="subheading mb-3">SignalWire</div>
-                            <ul>
-                                <li>Serve as the technical point of contact for customers building on the SignalWire platform, guiding voice, SMS, and AI agent integrations from onboarding through production.</li>
-                                <li>Troubleshoot customer implementations involving the Realtime SDK, REST APIs, webhooks, IVR call flows, and messaging, reproducing issues in Node.js to identify root causes.</li>
-                                <li>Translate customer requirements into technical recommendations and work with engineering and support to resolve escalations and drive adoption.</li>
-                                <li>Build reference examples and documentation to help customers implement common use cases such as IVR menus, voicemail, and SMS notifications.</li>
-                            </ul>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">September 2025 - Present</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Systems Engineer/Websmater</h3>
-                            <div class="subheading mb-3">Science and Systems Applications, Inc.</div>
-                            <ul>
-                                <li>Developed and maintained internal CMS features on Liferay DXP 7.4 using HTML, CSS, JavaScript, and FreeMarker, handling both front-end and back-end administration.</li>
-                                <li>Supported the launch of an enterprise E-Forms Hub, implementing form workflows and applying Section 508 accessibility requirements.</li>
-                                <li>Built an HR hiring dashboard and metadata templates on enterprise platforms, and supported UAT environments through release cycles.</li>
-                                <li>Led cloud migration and user training for the Box content management system; automated document-approval workflows with Box Relay.</li>
-                                <li>Administered Microsoft 365, SharePoint, Windows Server, and Hyper-V virtual machines in an Azure hybrid environment.</li>
-                            </ul>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">June 2024 - April 2025</span></div>
-                    </div>
-                    <!-- <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Junior Web Designer</h3>
-                            <div class="subheading mb-3">Shout! Media Productions</div>
-                            <p>Podcasting operational change management inside of workflows to establish a framework. Taking seamless key performance indicators offline to maximise the long tail. Keeping your eye on the ball while performing a deep dive on the start-up mentality to derive convergence on cross-platform integration.</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">July 2010 - December 2011</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Web Design Intern</h3>
-                            <div class="subheading mb-3">Shout! Media Productions</div>
-                            <p>Collaboratively administrate empowered markets via plug-and-play networks. Dynamically procrastinate B2C users after installed base benefits. Dramatically visualize customer directed convergence without revolutionary ROI.</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">September 2008 - June 2010</span></div>
-                    </div> -->
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Education-->
-            <section class="resume-section" id="education">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Education</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Grand Canyon University</h3>
-                            <div class="subheading mb-3">Master of Science</div>
-                            <div>Information Technology</div>
-                            <p>GPA: 3.5</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">March 2024 - July 2025</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Grand Canyon University</h3>
-                            <div class="subheading mb-3">Master of Science</div>
-                            <div>Software Development</div>
-                            <p>GPA: 3.93</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary"><i> Graduation: October 2026</i></span></div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Skills-->
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Skills</h2>
-                    <div class="subheading mb-3">Programming Languages & Tools</div>
-                    <ul class="list-inline dev-icons">
-                        <li class="list-inline-item"><i class="fab fa-html5"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-js-square"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-node"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-bootstrap"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-node-js"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-aws"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-git"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-github"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-npm"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-react"></i></li>
-                        <li class="list-inline-item"><i class="fa fa-database" ></i></li>
-                        <li class="list-inline-item"><i class="fab fa-python" ></i></li>
-                        <li class="list-inline-item"><i class="fa fa-passport" ></i></li>
-                        <li class="list-inline-item"><i class="fab fa-linux" ></i></li>
-                        <li class="list-inline-item"><i class="fa fa-cloud" ></i></li>
-                        <li class="list-inline-item"><i class="fab fa-docker" ></i></li>
-                    </ul>
-                    <div class="subheading mb-3">Workflow</div>
-                    <ul class="fa-ul mb-0">
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Responsive Web Design
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Cross Browser Testing & Debugging
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            End-to-End Development
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Agile & Client-Centered Approach
-                        </li>
-                    </ul>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Interests-->
-            <section class="resume-section" id="interests">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Interests</h2>
-                    <p>Apart from being a software engineering, my greatest joy comes from being a father to my three daughters. They inspire everything I do—from building better software to building a life filled with purpose and possibility.</p>
-                    <p class="mb-0">I’m passionate about creating a legacy of hard work, creativity, and faith that they can be proud of and carry forward. In my free time, I enjoy learning emerging technologies, building meaningful projects, and finding small ways to turn ideas into impact—for them, and for the future.</p>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Awards-->
-           <!--  <section class="resume-section" id="awards">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Awards & Certifications</h2>
-                    <ul class="fa-ul mb-0">
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            Google Analytics Certified Developer
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            Mobile Web Specialist - Google Certification
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            1
-                            <sup>st</sup>
-                            Place - University of Colorado Boulder - Emerging Tech Competition 2009
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            1
-                            <sup>st</sup>
-                            Place - University of Colorado Boulder - Adobe Creative Jam 2008 (UI Design Category)
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            2
-                            <sup>nd</sup>
-                            Place - University of Colorado Boulder - Emerging Tech Competition 2008
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            1
-                            <sup>st</sup>
-                            Place - James Buchanan High School - Hackathon 2006
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            3
-                            <sup>rd</sup>
-                            Place - James Buchanan High School - Hackathon 2005
-                        </li>
-                    </ul>
-                </div>
-            </section> -->
+  <head>
+    <%- include('partials/head', { title: 'Matthew Eady | Resume' }) %>
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+  </head>
+  <body id="page-top" data-bs-spy="scroll" data-bs-target="#sideNav" data-bs-root-margin="0px 0px -40%">
+    <nav class="navbar navbar-expand-lg resume-sidebar" id="sideNav" aria-label="Resume">
+      <div class="sidebar-inner">
+        <a class="navbar-brand" href="#page-top">
+          <span class="d-block d-lg-none">Matthew Eady</span>
+          <span class="d-none d-lg-block"><img class="img-profile" src="/images/portfolio/fullsize/profile.jpg" alt="Matthew Eady" /></span>
+        </a>
+        <div class="sidebar-actions d-flex align-items-center gap-2">
+          <%- include('partials/theme-toggle') %>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-list" aria-hidden="true"></i>
+          </button>
         </div>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script > window.addEventListener('DOMContentLoaded', event => {
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="/home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#interests">Interests</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
 
-    // Activate Bootstrap scrollspy on the main nav element
-    const sideNav = document.body.querySelector('#sideNav');
-    if (sideNav) {
-        new bootstrap.ScrollSpy(document.body, {
-            target: '#sideNav',
-            rootMargin: '0px 0px -40%',
-        });
-    };
+    <main class="resume-main">
+      <section class="resume-section is-intro" id="about">
+        <div class="resume-section-content">
+          <span class="eyebrow reveal">Software Engineer</span>
+          <h1 class="resume-name reveal" style="--delay: 80ms">Matthew <span class="text-accent">Eady</span></h1>
+          <div class="subheading contact-line mb-5 reveal" style="--delay: 160ms">
+            <span><i class="bi bi-geo-alt" aria-hidden="true"></i>1809 Byrd Street S</span>
+            <span><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+19125893385">(912) 589-3385</a></span>
+            <span><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:codinglifecorp@gmail.com">codinglifecorp@gmail.com</a></span>
+          </div>
+          <p class="lead mb-5 reveal" style="--delay: 240ms">I have experience applying agile methodologies to develop and deploy secure, scalable systems and web solutions. My collaborative, hands-on approach allows me to translate business needs into practical, technical outcomes—whether through cloud-based infrastructure, CMS automation, or full-stack development—delivering real value to users and organizations.</p>
+          <div class="social-icons reveal" style="--delay: 320ms">
+            <a class="social-icon" href="https://www.linkedin.com/in/matthew-eady-577107282/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a class="social-icon" href="https://github.com/M3Coding" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </section>
 
-    // Collapse responsive navbar when toggler is visible
-    const navbarToggler = document.body.querySelector('.navbar-toggler');
-    const responsiveNavItems = [].slice.call(
-        document.querySelectorAll('#navbarResponsive .nav-link')
-    );
-    responsiveNavItems.map(function (responsiveNavItem) {
-        responsiveNavItem.addEventListener('click', () => {
-            if (window.getComputedStyle(navbarToggler).display !== 'none') {
-                navbarToggler.click();
-            }
-        });
-    });
+      <section class="resume-section" id="experience">
+        <div class="resume-section-content">
+          <h2 class="reveal">Experience</h2>
 
-});</script>
-    </body>
+          <article class="timeline-item reveal">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-start gap-2">
+              <div>
+                <h3>Technical Success Manager</h3>
+                <div class="subheading">SignalWire</div>
+              </div>
+              <span class="date-pill"><i class="bi bi-calendar3" aria-hidden="true"></i>September 2025 - Present</span>
+            </div>
+            <ul>
+              <li>Serve as the technical point of contact for customers building on the SignalWire platform, guiding voice, SMS, and AI agent integrations from onboarding through production.</li>
+              <li>Troubleshoot customer implementations involving the Realtime SDK, REST APIs, webhooks, IVR call flows, and messaging, reproducing issues in Node.js to identify root causes.</li>
+              <li>Translate customer requirements into technical recommendations and work with engineering and support to resolve escalations and drive adoption.</li>
+              <li>Build reference examples and documentation to help customers implement common use cases such as IVR menus, voicemail, and SMS notifications.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-start gap-2">
+              <div>
+                <h3>Systems Engineer/Webmaster</h3>
+                <div class="subheading">Science and Systems Applications, Inc.</div>
+              </div>
+              <span class="date-pill"><i class="bi bi-calendar3" aria-hidden="true"></i>June 2024 - April 2025</span>
+            </div>
+            <ul>
+              <li>Developed and maintained internal CMS features on Liferay DXP 7.4 using HTML, CSS, JavaScript, and FreeMarker, handling both front-end and back-end administration.</li>
+              <li>Supported the launch of an enterprise E-Forms Hub, implementing form workflows and applying Section 508 accessibility requirements.</li>
+              <li>Built an HR hiring dashboard and metadata templates on enterprise platforms, and supported UAT environments through release cycles.</li>
+              <li>Led cloud migration and user training for the Box content management system; automated document-approval workflows with Box Relay.</li>
+              <li>Administered Microsoft 365, SharePoint, Windows Server, and Hyper-V virtual machines in an Azure hybrid environment.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="resume-section" id="education">
+        <div class="resume-section-content">
+          <h2 class="reveal">Education</h2>
+
+          <article class="timeline-item reveal">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-start gap-2">
+              <div>
+                <h3>Grand Canyon University</h3>
+                <div class="subheading">Master of Science · Information Technology</div>
+                <p>GPA: 3.5</p>
+              </div>
+              <span class="date-pill"><i class="bi bi-calendar3" aria-hidden="true"></i>March 2024 - July 2025</span>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-start gap-2">
+              <div>
+                <h3>Grand Canyon University</h3>
+                <div class="subheading">Master of Science · Software Development</div>
+                <p>GPA: 3.93</p>
+              </div>
+              <span class="date-pill"><i class="bi bi-mortarboard" aria-hidden="true"></i>Graduation: October 2026</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="resume-section" id="skills">
+        <div class="resume-section-content">
+          <h2 class="reveal">Skills</h2>
+          <div class="subheading mb-3 reveal">Programming Languages &amp; Tools</div>
+          <ul class="dev-icons reveal">
+            <% skills.forEach(s => { %>
+              <li title="<%= s.label %>"><i class="<%= s.icon %>" aria-hidden="true"></i><span class="visually-hidden"><%= s.label %></span></li>
+            <% }) %>
+          </ul>
+          <div class="subheading mb-3 reveal">Workflow</div>
+          <ul class="check-list reveal">
+            <% workflow.forEach(w => { %>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><%= w %></li>
+            <% }) %>
+          </ul>
+        </div>
+      </section>
+
+      <section class="resume-section" id="interests">
+        <div class="resume-section-content">
+          <h2 class="reveal">Interests</h2>
+          <p class="reveal">Apart from being a software engineer, my greatest joy comes from being a father to my three daughters. They inspire everything I do—from building better software to building a life filled with purpose and possibility.</p>
+          <p class="mb-0 reveal">I’m passionate about creating a legacy of hard work, creativity, and faith that they can be proud of and carry forward. In my free time, I enjoy learning emerging technologies, building meaningful projects, and finding small ways to turn ideas into impact—for them, and for the future.</p>
+        </div>
+      </section>
+
+      <%- include('partials/footer') %>
+    </main>
+
+    <%- include('partials/scripts') %>
+  </body>
 </html>

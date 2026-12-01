@@ -37,24 +37,26 @@ app.get("/privacy", (req, res) => {
 })
 
 app.post("/api/send-email", async (req, res) => {
-    const name = req.body.name;
-    const email =req.body.email;
-    const phone = req.body.phone;
-    const message = req.body.message;
+    const { name = "", email = "", phone = "", message = "", sms_opt_in } = req.body;
+    const smsOptIn = sms_opt_in === "yes" ? "Yes" : "No";
+    const escapeHtml = (value) =>
+        String(value).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
     const emailData = {
         from: `codinglifecorp@gmail.com`,
         to: "codinglifecorp@gmail.com",
-        subject: `New Form Submission from ${name}`,
-        text: `Recieved a new submission: \n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nInquiry: ${message}`,
-        html: `<p><strong>Name:</strong> ${name}</p>
-                <p><strong>Email:</strong> ${email}</p>
-                <p><strong>Inquiry:</strong> ${message}</p>`
+        subject: `New Form Submission from ${String(name).replace(/[\r\n]+/g, " ")}`,
+        text: `Received a new submission: \n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nSMS opt-in: ${smsOptIn}\nInquiry: ${message}`,
+        html: `<p><strong>Name:</strong> ${escapeHtml(name)}</p>
+                <p><strong>Email:</strong> ${escapeHtml(email)}</p>
+                <p><strong>Phone:</strong> ${escapeHtml(phone)}</p>
+                <p><strong>SMS opt-in:</strong> ${smsOptIn}</p>
+                <p><strong>Inquiry:</strong> ${escapeHtml(message)}</p>`
 
     };
     try {
         await mg.messages.create(process.env.MAILGUN_DOMAIN, emailData);
-        return res.send("✅ Your resquest has been sent successfully!");
+        return res.send("✅ Your request has been sent successfully!");
     } catch (error) {
         console.log(error);
         return res.status(500).json({success: false, error: 'Internal server error'})

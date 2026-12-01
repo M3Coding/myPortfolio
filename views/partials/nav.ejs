@@ -1,0 +1,28 @@
+<%
+  const base = locals.navBase || '';
+  const solid = locals.navSolid || false;
+%>
+<nav class="navbar navbar-expand-lg site-nav <%= solid ? 'is-solid' : 'on-dark' %>" id="mainNav" aria-label="Main">
+  <div class="container">
+    <a class="navbar-brand" href="<%= base ? base : '#page-top' %>">
+      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+      <span>Coding<span class="brand-accent">4</span>Life</span>
+    </a>
+    <div class="d-flex align-items-center gap-2 order-lg-last ms-lg-3">
+      <%- include('theme-toggle') %>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="<%= base %>#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="<%= base %>#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="<%= base %>#portfolio">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="/resume">Resume</a></li>
+        <li class="nav-item"><a class="nav-link" href="<%= base %>#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
